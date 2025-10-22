@@ -1,0 +1,20 @@
+.nav {
+  position: fixed;
+  top: 0;
+  right: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  background-color: transparent;
+}
+
+.nav > a {
+  text-decoration: none;
+  color: white;
+  transition: all 150ms ease-in-out;
+}
+
+.nav > a:hover {
+  color: #f6b12f;
+}
